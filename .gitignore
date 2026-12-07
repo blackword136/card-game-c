@@ -1,0 +1,44 @@
+# Visual Studio
+.vs/
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.user
+*.userosscache
+*.suo
+
+# 构建目录
+Debug/
+Release/
+x64/
+x86/
+ARM/
+ARM64/
+out/
+build/
+cmake-build-*/
+
+# 编译产物
+*.exe
+*.obj
+*.o
+*.ilk
+*.pdb
+*.idb
+*.exp
+*.lib
+*.dll
+*.a
+*.log
+*.tlog
+*.lastbuildstate
+*.res
+
+# 其他临时文件
+*.tmp
+*.bak
+*.cache
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
